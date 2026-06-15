@@ -1,0 +1,88 @@
+/* Clean Admin Styles - No Decorative Shapes */
+
+/* Layout */
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+/* Sidebar */
+.admin-sidebar {
+    width: 260px;
+    background: white;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.06);
+    position: fixed;
+    top: 72px;
+    bottom: 0;
+    left: 0;
+    padding: 30px 0;
+    z-index: 1000;
+}
+
+.sidebar-menu a {
+    padding: 12px 24px;
+    color: #6c757d;
+    border-left: 4px solid transparent;
+    transition: all 0.2s;
+}
+
+.sidebar-menu a:hover, .sidebar-menu li.active a {
+    background: #f8f9fa;
+    color: #495057;
+    border-left-color: #007bff;
+}
+
+.admin-main {
+    margin-left: 260px;
+    padding: 2rem;
+    flex: 1;
+}
+
+/* Cards & Tables */
+.card {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    border: 1px solid #e9ecef;
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+    color: #495057;
+}
+
+.table td {
+    vertical-align: middle;
+    border-color: #f1f3f4;
+}
+
+.status-pending { background-color: #fff3cd; color: #856404; }
+.status-confirmed { background-color: #d1ecf1; color: #0c5460; }
+.status-shipped { background-color: #d4edda; color: #155724; }
+.status-delivered { background-color: #f8d7da; color: #721c24; }
+
+/* Status Badge Colors */
+.bg-warning.status-badge { color: #856404; }
+.bg-info.status-badge { color: #0c5460; }
+.bg-primary.status-badge { color: #004085; }
+.bg-success.status-badge { color: #155724; }
+
+/* Footer */
+.footer {
+    margin-top: auto;
+    margin-left: 260px;
+    padding: 2rem 0;
+    background: white;
+    border-top: 1px solid #e9ecef;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .admin-main, .footer {
+        margin-left: 0;
+    }
+    .admin-sidebar {
+        transform: translateX(-100%);
+    }
+}
